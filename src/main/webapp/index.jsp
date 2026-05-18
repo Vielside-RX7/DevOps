@@ -89,7 +89,7 @@
 <body>
   <div class="card">
     <span class="badge">🚀 DEPLOYED VIA JENKINS + DOCKER</span>
-    <h1>Arnav's DevOps Portal</h1>
+    <h1>Kanishka's DevOps Portal</h1>
     <p class="subtitle">NIE Mysuru — CSE 4NI23CS077</p>
 
     <form action="register" method="post">
